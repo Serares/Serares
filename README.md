@@ -8,7 +8,7 @@ I'm a Full Stack Developer with a deep passion for self-hosting and infrastructu
 
 Currently focused on building efficient CI/CD pipelines, creating reusable infrastructure components, and exploring the intersection of modern web development and self-hosted services.
 
-You can checkout my (gitea instance)[https://git.bytebound.tech/]
+You can checkout my [gitea instance](https://git.bytebound.tech/)
 
 ---
 
